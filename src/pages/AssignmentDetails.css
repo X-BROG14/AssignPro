@@ -1,0 +1,86 @@
+/* Layout & Cards */
+.detail-page-container {
+  padding: 40px;
+  color: white;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+}
+
+.detail-card {
+  background-color: #1a1b23;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #2a2b36;
+}
+
+.detail-meta {
+  display: flex;
+  gap: 20px;
+  color: #a0a0a0;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #2a2b36;
+}
+
+/* Form Styles */
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #e0e0e0;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  background-color: #0f0f13;
+  color: white;
+  border: 1px solid #3f4050; /* Slightly lighter border so inputs are visible */
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #ffb800; /* AssignPro Yellow Focus */
+}
+
+/* FIX: Stops browser autofill from turning the input white! */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active{
+    -webkit-box-shadow: 0 0 0 30px #0f0f13 inset !important;
+    -webkit-text-fill-color: white !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.bid-submit-btn {
+  background-color: #ffb800;
+  color: black;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 15px;
+  transition: background-color 0.2s ease;
+}
+
+.bid-submit-btn:hover {
+  background-color: #e6a600;
+}
+
+.existing-bid-card {
+  background-color: #0f0f13;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #2a2b36;
+  margin-bottom: 15px;
+}

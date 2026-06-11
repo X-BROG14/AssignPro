@@ -1,0 +1,384 @@
+/* src/App.css */
+
+/* Global App Container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* =========================================
+   Navbar Styling
+   ========================================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 20px 6%; /* Scalable horizontal spacing */
+  background-color: #15181e; 
+  border-bottom: 1px solid #2a2d35; 
+  position: sticky; 
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.navbar .logo a {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #a0aabf;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff; 
+}
+
+/* Post Assignment Button */
+.nav-actions {
+  display: flex;
+  align-items: center;
+}
+
+.btn-primary {
+  background-color: #FFB800; 
+  color: #000000;
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   Home Page Hero Section Styling
+   ========================================= */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: calc(100vh - 80px); /* Fills screen perfectly below navbar */
+  padding: 40px 6%;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(0, 210, 106, 0.1);
+  color: #00d26a;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  width: fit-content; /* Prevents badge from stretching */
+}
+
+.hero-title {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  color: white;
+  margin-bottom: 24px;
+  letter-spacing: -1px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #a0aabf;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.action-btn {
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.browse-assignments {
+  background-color: #2a2d35;
+  color: white;
+}
+
+.view-leaderboard {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #2a2d35;
+}
+
+.hero-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 24px;
+  border: 1px solid #FFB800;
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 23px;
+  display: block;
+  opacity: 0.8;
+}
+
+.floating-stat {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background-color: #00d26a;
+  padding: 16px 24px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: black;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Gives some breathing room between Login and the yellow button */
+}
+
+.login-nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.login-nav-link:hover {
+  color: #ffb800; /* AssignPro Yellow hover effect */
+}
+
+/* Primary Accent Button */
+.btn-primary {
+  background-color: #ffb800; /* AssignPro Yellow */
+  color: #000000;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none; /* Kills the default link underline */
+  font-weight: bold;
+  font-size: 1rem;
+  display: inline-block; /* Makes the link respect padding like a button */
+  transition: all 0.2s ease;
+  border: 1px solid #ffb800;
+}
+
+.btn-primary:hover {
+  background-color: #e6a600;
+  border-color: #e6a600;
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* Secondary Ghost Button */
+.btn-secondary {
+  background-color: transparent;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none; /* Kills the default link underline */
+  font-weight: bold;
+  font-size: 1rem;
+  display: inline-block;
+  border: 1px solid #4a4b56; /* Subtle grey border */
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: #ffffff; /* Border lights up on hover */
+  background-color: rgba(255, 255, 255, 0.05); /* Slight highlight */
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* --- MARQUEE STYLING --- */
+
+.marquee-container {
+  display: flex;
+  overflow: hidden;
+  margin-top: 80px; /* Pushes it down below your hero image */
+  padding: 30px 0;
+  background: rgba(255, 255, 255, 0.02); /* Very subtle background band */
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.marquee-track {
+  display: flex;
+  flex-shrink: 0; /* Prevents the items from squishing together */
+  align-items: center;
+  gap: 30px; /* Space between each pill */
+  padding-right: 30px; /* Must match the gap for a perfect loop */
+  animation: scrollMarquee 25s linear infinite;
+}
+
+/* Pro-tip: Pause the animation if the user hovers over it! */
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-item {
+  padding: 12px 28px;
+  background-color: #1a1b23;
+  border: 1px solid #2a2b36;
+  border-radius: 50px; /* Creates the sleek pill shape */
+  color: #e0e0e0;
+  font-weight: 500;
+  font-size: 1.05rem;
+  white-space: nowrap;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* The actual engine making it move */
+@keyframes scrollMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    /* Moves the entire track exactly 100% to the left */
+    transform: translateX(-100%); 
+  }
+}
+
+.marquee-container {
+  /* ... your other rules ... */
+  margin-top: 120px; /* Increase this number to push it further down */
+}
+
+/* --- ABOUT US SECTION --- */
+.about-section {
+  max-width: 1200px;
+  margin: 100px auto 50px auto; /* 100px gap from whatever is above it */
+  padding: 0 20px;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-header h2 {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.about-header p {
+  color: #a0a0a0;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* The Grid Container */
+.about-grid {
+  display: grid;
+  /* Automatically switches from 3 columns to 1 column on small screens! */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* The Individual Cards */
+.about-card {
+  background-color: #1a1b23;
+  border: 1px solid #2a2b36;
+  border-radius: 12px;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px); /* Lift effect */
+  border-color: #ffb800; /* Yellow border on hover */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.about-card h3 {
+  color: #ffb800;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.about-card p {
+  color: #a0a0a0;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* --- TOP HERO SECTION LAYOUT --- */
+.hero-split {
+  display: flex;
+  flex-direction: row; /* This is the magic that strictly prevents vertical stacking! */
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 100px;
+  min-height: 80vh;
+}
+
+/* Bonus: This makes it automatically stack vertically ONLY if someone looks at it on a small phone screen! */
+@media (max-width: 900px) {
+  .hero-split {
+    flex-direction: column;
+    text-align: center;
+  }
+}

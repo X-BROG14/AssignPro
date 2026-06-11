@@ -1,0 +1,24 @@
+/* src/index.css */
+
+/* Clear out default browser margin/padding spacing completely */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Force the page containers to occupy full screen dimensions natively */
+html, 
+body, 
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0d0f12; /* Deep base dark theme */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden; /* Prevent ugly horizontal scrolling bars */
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}

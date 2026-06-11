@@ -1,0 +1,235 @@
+/* src/pages/Browse.css */
+.browse-page {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.browse-header .browse-title {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.browse-header .browse-subtitle {
+  color: #a0aabf;
+  font-size: 1.1rem;
+}
+
+/* Search and Filters */
+.search-filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.search-bar {
+  flex-grow: 1;
+  display: flex;
+  background-color: #1a1d24;
+  border: 1px solid #2a2d35;
+  border-radius: 8px;
+  padding: 0 16px;
+  align-items: center;
+}
+
+.search-bar input {
+  flex-grow: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 12px 0;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.filter-dropdown {
+  background-color: #1a1d24;
+  border: 1px solid #2a2d35;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.metric-card {
+  background-color: #1a1d24;
+  border: 1px solid #2a2d35;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.metric-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.green-icon { background-color: rgba(0, 210, 106, 0.1); color: #00d26a; }
+.blue-icon { background-color: rgba(0, 122, 255, 0.1); color: #007aff; }
+.purple-icon { background-color: rgba(157, 78, 221, 0.1); color: #9d4edd; }
+
+.metric-details h2 {
+  color: white;
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.metric-details span {
+  color: #a0aabf;
+  font-size: 0.9rem;
+}
+
+/* Assignments Grid */
+.assignments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 24px;
+}
+
+.assignment-card {
+  background-color: #1a1d24;
+  border: 1px solid #2a2d35;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.assignment-card:hover {
+  transform: translateY(-4px);
+  border-color: #00d26a;
+}
+
+.card-tags {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tag-subject {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid currentColor;
+}
+
+.tag-subject.green-dark { color: #00d26a; }
+
+.tag-difficulty {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.tag-difficulty.red { background-color: #ff3b30; color: white; }
+.tag-difficulty.white { background-color: #ffffff; color: black; }
+
+.card-title {
+  color: white;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.card-description {
+  color: #a0aabf;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #a0aabf;
+  font-size: 0.9rem;
+  padding-top: 16px;
+  border-top: 1px solid #2a2d35;
+}
+
+.meta-left, .meta-right {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.meta-budget {
+  color: #00d26a;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.meta-status.green-bright {
+  color: #00d26a;
+  background-color: rgba(0, 210, 106, 0.1);
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.card-btn {
+  background-color: #00d26a;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: opacity 0.2s;
+}
+
+.card-btn:hover {
+  opacity: 0.9;
+}
+
+
+
+
+.assignments-grid {
+  display: grid;
+  /* This magic line makes it responsive: 
+     It fits as many 320px cards into a row as possible, 
+     and stretches them to fill any leftover space! */
+  grid-template-columns: 1fr 1fr;
+  gap: 30px; /* Space between the cards */
+  margin-top: 30px;
+}
+
+/* Optional: Make sure the cards stretch to the same height */
+.assignments-grid > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

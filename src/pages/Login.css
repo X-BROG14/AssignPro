@@ -1,0 +1,90 @@
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  color: white;
+}
+
+.login-container {
+  background-color: #1a1b23; /* Matches your feature cards */
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.login-subtitle {
+  color: #a0a0a0;
+  margin-bottom: 30px;
+  font-size: 0.9rem;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.input-group input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #2a2b36;
+  background-color: #0f0f13;
+  color: white;
+  font-size: 1rem;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #ffb800; /* AssignPro Yellow */
+}
+
+.login-submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #ffb800; /* AssignPro Yellow */
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-submit-btn:hover {
+  background-color: #e5a600;
+}
+
+.status-message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Login Button Styling */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #ffb800;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.2s ease;
+}
+
+.login-btn:hover {
+  background-color: #e6a600; /* Slightly darker yellow when hovered */
+}
